@@ -1,0 +1,6 @@
+{
+  "name": "Cinephiler Movie App",
+  "description": "A dark-themed movie tracking and logging workspace featuring TMDB API search and exportable Flutter source codes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

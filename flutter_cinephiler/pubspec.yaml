@@ -1,0 +1,42 @@
+name: flutter_cinephiler
+description: "A gorgeous modern dark-themed movie tracker and logger application based on the Cinephiler Figma design."
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # State Management
+  provider: ^6.0.5
+  
+  # Firebase Backend Services
+  firebase_core: ^2.24.0
+  firebase_auth: ^4.15.0
+  cloud_firestore: ^4.13.0
+  
+  # HTTP Client for TMDB API
+  http: ^1.1.0
+  
+  # Image Rendering and Caching
+  cached_network_image: ^3.3.1
+  
+  # Shared Preferences for Offline caching & local fallbacks
+  shared_preferences: ^2.2.2
+  
+  # Icon libraries and indicators
+  flutter_spinkit: ^5.2.0
+  lucide_icons: ^0.820.0 # or custom icons
+  intl: ^0.18.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  
+    
